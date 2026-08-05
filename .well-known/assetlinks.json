@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.asatfour.kioku",
+      "sha256_cert_fingerprints": ["CA:23:0D:60:1D:12:E7:7E:C0:52:56:3B:19:26:06:BC:42:03:47:39:67:72:7A:AE:4D:3A:E4:32:F5:3F:31:65"]
+    }
+  }
+]
